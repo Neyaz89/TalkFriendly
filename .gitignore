@@ -2,66 +2,70 @@
 # Dependencies
 # =========================
 node_modules/
-.pnp
-.pnp.js
 .venv/
 venv/
 env/
-
-# =========================
-# Next.js / React
-# =========================
-.next/
-out/
-build/
-dist/
-.cache/
-
-# Next.js build output
-/.next/
-/out/
-
-# production
-/build
 
 # =========================
 # Environment Variables
 # =========================
 .env
 .env.*
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
 !.env.example
 
 # =========================
-# Testing
+# Build / Cache
 # =========================
-/coverage
-.nyc_output
+dist/
+build/
+.cache/
+.tmp/
+.temp/
 
 # =========================
-# Vercel
+# React Native / Expo
 # =========================
-.vercel
+.expo/
+.expo-shared/
+.metro-health-check*
+*.jks
+*.keystore
+
+# Expo / EAS local files
+.eas/
+eas-build-local/
+android/.gradle/
+android/app/build/
+android/build/
+ios/Pods/
+ios/build/
 
 # =========================
-# TypeScript
+# Python / FastAPI
 # =========================
-*.tsbuildinfo
-next-env.d.ts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
 
 # =========================
 # Logs
 # =========================
 *.log
 logs/
+
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
-lerna-debug.log*
 
 # =========================
 # IDE / Editors
@@ -69,11 +73,9 @@ lerna-debug.log*
 .vscode/*
 !.vscode/settings.json
 !.vscode/extensions.json
+
 .idea/
 *.iml
-*.swp
-*.swo
-*~
 
 # =========================
 # OS Files
@@ -81,21 +83,14 @@ lerna-debug.log*
 .DS_Store
 Thumbs.db
 desktop.ini
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
 
 # =========================
-# PWA files
+# Coverage
 # =========================
-**/public/sw.js
-**/public/workbox-*.js
-**/public/worker-*.js
-**/public/sw.js.map
-**/public/workbox-*.js.map
-**/public/worker-*.js.map
+coverage/
+htmlcov/
+.coverage
+.coverage.*
 
 # =========================
 # Database / Local Files
@@ -105,13 +100,17 @@ desktop.ini
 *.db
 
 # =========================
-# Documentation files (optional)
+# Secrets / Certificates
 # =========================
-REDESIGN_SUMMARY.md
-ATTRACTIVE_REDESIGN.md
+*.pem
+*.key
+*.crt
+secrets/
+credentials/
 
 # =========================
 # Temporary files
 # =========================
-.tmp/
-.temp/
+*.swp
+*.swo
+*~

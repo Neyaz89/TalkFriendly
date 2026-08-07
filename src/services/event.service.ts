@@ -6,8 +6,8 @@ import type { ListeningCircle, AppEvent } from "@/types";
 import { MOCK_CIRCLES, MOCK_EVENTS } from "@/mocks/events.mock";
 import { delay } from "@/lib/utils";
 
-let mockCircles = [...MOCK_CIRCLES];
-let mockEvents = [...MOCK_EVENTS];
+const mockCircles = [...MOCK_CIRCLES];
+const mockEvents = [...MOCK_EVENTS];
 
 export const eventService = {
   /**

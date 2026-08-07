@@ -231,7 +231,7 @@ function MoodEntryRow({ entry }: { entry: MoodEntry }) {
             </div>
 
             {entry.notes && (
-              <p className="text-xs text-muted mt-2 italic line-clamp-1">"{entry.notes}"</p>
+              <p className="text-xs text-muted mt-2 italic line-clamp-1">&ldquo;{entry.notes}&rdquo;</p>
             )}
 
             {entry.aiInsight && (

@@ -112,7 +112,7 @@ function CommunityCard({ community, onJoin }: { community: Community; onJoin: (i
         {community.weeklyQuestion && (
           <div className="bg-secondary rounded-xl px-3 py-2 mb-3">
             <p className="text-xs text-muted font-medium mb-0.5">This week:</p>
-            <p className="text-xs text-text italic line-clamp-2">"{community.weeklyQuestion}"</p>
+            <p className="text-xs text-text italic line-clamp-2">&ldquo;{community.weeklyQuestion}&rdquo;</p>
           </div>
         )}
 

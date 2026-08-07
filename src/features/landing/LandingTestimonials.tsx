@@ -93,7 +93,7 @@ export function LandingTestimonials() {
               <Quote className="h-6 w-6 text-primary-200 mb-3" aria-hidden="true" />
 
               <p className="text-sm text-text leading-relaxed mb-6 italic">
-                "{t.quote}"
+                &ldquo;{t.quote}&rdquo;
               </p>
 
               <div className="flex items-center gap-3">

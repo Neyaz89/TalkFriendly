@@ -116,7 +116,7 @@ export function JournalEntryView({ entryId }: { entryId: string }) {
                   <Sparkles className="h-4 w-4 text-primary" aria-hidden="true" />
                   <p className="text-sm font-semibold text-primary">AI Reflection</p>
                 </div>
-                <p className="text-sm text-primary-800 italic leading-relaxed">"{reflection}"</p>
+                <p className="text-sm text-primary-800 italic leading-relaxed">&ldquo;{reflection}&rdquo;</p>
               </CardContent>
             </Card>
           ) : (

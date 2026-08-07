@@ -6,7 +6,7 @@
 
 import React, { useEffect, useState } from "react";
 import { motion } from "framer-motion";
-import { MessageSquare, Plus, Trash2 } from "lucide-react";
+import { MessageSquare, Plus, Search } from "lucide-react";
 import { aiService } from "@/services/ai.service";
 import type { Conversation } from "@/types";
 import { formatDate, truncate } from "@/lib/utils";

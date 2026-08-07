@@ -97,7 +97,7 @@ export function CheckInView() {
 
           <CheckCircle2 className="h-6 w-6 text-green-500 mx-auto mb-3" />
           <h2 className="text-2xl font-bold text-text mb-2">Check-in complete!</h2>
-          <p className="text-muted mb-6">Thanks for checking in. You've maintained your {14}-day streak. 🔥</p>
+          <p className="text-muted mb-6">Thanks for checking in. You&apos;ve maintained your {14}-day streak. 🔥</p>
 
           {aiInsight && (
             <div className="bg-primary-50 border border-primary-100 rounded-2xl p-4 mb-6 text-left">

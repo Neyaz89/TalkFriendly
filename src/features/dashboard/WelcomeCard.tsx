@@ -86,7 +86,7 @@ export function WelcomeCard({ data }: WelcomeCardProps) {
             <p className="text-xs font-semibold text-muted uppercase tracking-wider mb-2">
               Today&apos;s Reflection
             </p>
-            <p className="text-sm text-text italic leading-relaxed">"{data.todayReflection}"</p>
+            <p className="text-sm text-text italic leading-relaxed">&ldquo;{data.todayReflection}&rdquo;</p>
           </div>
         )}
       </CardContent>

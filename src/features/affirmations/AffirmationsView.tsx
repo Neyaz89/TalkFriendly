@@ -109,7 +109,7 @@ export function AffirmationsView() {
                 <p className="text-xs font-semibold text-primary uppercase tracking-wider">Today&apos;s Affirmation</p>
               </div>
               <p className="text-xl font-semibold text-text leading-relaxed italic mb-4">
-                "{dailyAffirmation.text}"
+                &ldquo;{dailyAffirmation.text}&rdquo;
               </p>
               <div className="flex justify-center gap-3">
                 <Button
@@ -154,7 +154,7 @@ export function AffirmationsView() {
                 <textarea
                   value={newText}
                   onChange={(e) => setNewText(e.target.value)}
-                  placeholder="I am worthy of love, rest, and all good things…"
+                  placeholder="I am worthy of love, rest, and all good things&hellip;"
                   rows={3}
                   className="w-full resize-none rounded-xl border border-border px-4 py-3 text-sm text-text placeholder:text-muted focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary"
                   aria-label="Affirmation text"
@@ -199,7 +199,7 @@ export function AffirmationsView() {
           className="gap-2"
         >
           <Sparkles className="h-4 w-4" />
-          {isGenerating ? "Generating…" : "Generate AI Affirmation"}
+          {isGenerating ? "Generating&hellip;" : "Generate AI Affirmation"}
         </Button>
 
         {/* Category for generation */}
@@ -281,7 +281,7 @@ function AffirmationCard({
         <div className="flex items-start gap-4">
           <div className="flex-1">
             <p className="text-sm text-text leading-relaxed italic mb-2">
-              "{affirmation.text}"
+              &ldquo;{affirmation.text}&rdquo;
             </p>
             <div className="flex items-center gap-2">
               {affirmation.isAiGenerated && (

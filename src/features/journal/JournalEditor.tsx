@@ -132,7 +132,7 @@ export function JournalEditor() {
                   onClick={() => setContent((prev) => prev ? prev + "\n\n" + prompt.prompt + "\n" : prompt.prompt + "\n")}
                   className="w-full text-left text-sm text-primary-800 hover:text-primary p-2 rounded-xl hover:bg-primary-100 transition-colors"
                 >
-                  "{prompt.prompt}"
+                  "                  &ldquo;{prompt.prompt}&rdquo;"
                 </button>
               ))}
             </div>
@@ -197,7 +197,7 @@ export function JournalEditor() {
                 className="mt-3 p-4 bg-primary-50 rounded-xl border border-primary-100"
               >
                 <p className="text-xs font-semibold text-primary mb-2">AI Reflection</p>
-                <p className="text-sm text-primary-800 italic leading-relaxed">"{reflection}"</p>
+                <p className="text-sm text-primary-800 italic leading-relaxed">&ldquo;{reflection}&rdquo;</p>
               </motion.div>
             )}
           </div>

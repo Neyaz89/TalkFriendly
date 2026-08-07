@@ -37,7 +37,7 @@ export default function ForgotPasswordPage() {
         <Button asChild className="w-full" size="lg">
           <Link href={ROUTES.LOGIN}>Back to sign in</Link>
         </Button>
-        <p className="text-sm text-muted mt-4">Didn't receive it? <button type="button" onClick={() => setSent(false)} className="text-primary hover:underline">Try again</button></p>
+        <p className="text-sm text-muted mt-4">Didn&apos;t receive it? <button type="button" onClick={() => setSent(false)} className="text-primary hover:underline">Try again</button></p>
       </motion.div>
     );
   }
@@ -46,7 +46,7 @@ export default function ForgotPasswordPage() {
     <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }}>
       <div className="mb-8">
         <h1 className="text-2xl font-bold text-text">Reset your password</h1>
-        <p className="text-muted mt-1">Enter your email and we'll send you a reset link.</p>
+        <p className="text-muted mt-1">Enter your email and we&apos;ll send you a reset link.</p>
       </div>
       <form onSubmit={handleSubmit(onSubmit)} className="space-y-4">
         <Input label="Email" type="email" placeholder="you@example.com" leftIcon={<Mail className="h-4 w-4" />} error={errors.email?.message} {...register("email")} />

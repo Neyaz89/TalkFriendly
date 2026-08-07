@@ -128,7 +128,7 @@ export function CommunityDetailView({ communityId }: CommunityDetailViewProps) {
                 <Sparkles className="h-4 w-4 text-primary" aria-hidden="true" />
                 <p className="text-xs font-semibold text-primary">Question of the Week</p>
               </div>
-              <p className="text-sm text-primary-800 italic">"{community.weeklyQuestion}"</p>
+              <p className="text-sm text-primary-800 italic">&ldquo;{community.weeklyQuestion}&rdquo;</p>
             </div>
           )}
         </CardContent>

@@ -250,7 +250,7 @@ export function ListenerProfileView({ listenerId }: { listenerId: string }) {
                     </div>
                   </div>
                 </div>
-                <p className="text-sm text-muted leading-relaxed italic">"{review.comment}"</p>
+                <p className="text-sm text-muted leading-relaxed italic">&ldquo;{review.comment}&rdquo;</p>
                 <Badge variant="secondary" className="text-xs mt-2 capitalize">{review.sessionType} session</Badge>
               </motion.div>
             ))

@@ -3,6 +3,7 @@ import { ListenerProfileView } from "@/features/listeners/ListenerProfileView";
 
 export const metadata: Metadata = { title: "Listener Profile | Heylo" };
 
-export default function ListenerProfilePage({ params }: { params: { id: string } }) {
-  return <ListenerProfileView listenerId={params.id} />;
+export default async function ListenerProfilePage({ params }: { params: Promise<{ id: string }> }) {
+  const { id } = await params;
+  return <ListenerProfileView listenerId={id} />;
 }

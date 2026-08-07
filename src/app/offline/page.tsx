@@ -13,7 +13,7 @@ export default function OfflinePage() {
           Take a breath. We&apos;ll be here when you&apos;re back.
         </p>
         <p className="text-sm text-muted italic">
-          "The present moment is the only moment available to us." — Thich Nhat Hanh
+          &ldquo;The present moment is the only moment available to us.&rdquo; — Thich Nhat Hanh
         </p>
       </div>
     </div>

@@ -12,8 +12,8 @@ import type {
 import { MOCK_COMMUNITIES, MOCK_COMMUNITY_POSTS } from "@/mocks/communities.mock";
 import { delay, generateId } from "@/lib/utils";
 
-let mockCommunities = [...MOCK_COMMUNITIES];
-let mockPosts = [...MOCK_COMMUNITY_POSTS];
+const mockCommunities = [...MOCK_COMMUNITIES];
+const mockPosts = [...MOCK_COMMUNITY_POSTS];
 
 export const communityService = {
   /**

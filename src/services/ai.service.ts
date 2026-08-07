@@ -7,7 +7,7 @@ import type { ChatMessage, Conversation, SendMessagePayload, AiInsight, Conversa
 import { MOCK_AI_RESPONSES, MOCK_SUGGESTIONS, MOCK_CONVERSATIONS, MOCK_AI_INSIGHTS } from "@/mocks/ai.mock";
 import { delay, generateId } from "@/lib/utils";
 
-let mockConversations = [...MOCK_CONVERSATIONS];
+const mockConversations = [...MOCK_CONVERSATIONS];
 
 export const aiService = {
   /**
@@ -126,7 +126,7 @@ export const aiService = {
    * POST /ai/affirmation
    * Generates an affirmation based on conversation context.
    */
-  async generateAffirmationFromChat(context: string): Promise<string> {
+  async generateAffirmationFromChat(_context: string): Promise<string> {
     await delay(1000);
 
     return "I am navigating challenges with wisdom and grace. Every difficulty I face is shaping me into someone stronger.";

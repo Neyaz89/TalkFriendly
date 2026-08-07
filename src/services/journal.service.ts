@@ -128,9 +128,9 @@ export const journalService = {
    * DELETE /journal/:id
    * Deletes a journal entry.
    */
-  async deleteJournal(id: string): Promise<void> {
+  async deleteJournal(_id: string): Promise<void> {
     await delay(400);
-    mockEntries = mockEntries.filter((e) => e.id !== id);
+    mockEntries = mockEntries.filter((e) => e.id !== _id);
   },
 
   /**
@@ -148,7 +148,7 @@ export const journalService = {
    * POST /journal/:id/reflect
    * Generates an AI reflection on a journal entry.
    */
-  async generateReflection(journalId: string): Promise<string> {
+  async generateReflection(_journalId: string): Promise<string> {
     await delay(1500); // Slightly longer to simulate AI processing
 
     const reflections = [

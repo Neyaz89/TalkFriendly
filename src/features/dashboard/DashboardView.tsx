@@ -300,7 +300,7 @@ export function DashboardView() {
                 <div className="bg-gradient-to-br from-[#B8936E]/5 to-[#E4BC6F]/5 rounded-2xl p-6 border border-[#B8936E]/20 shadow-md">
                   <h3 className="text-sm font-semibold text-[#2A2419] mb-1">SUGGESTED LISTENER</h3>
                   <div className="mt-4 flex items-start gap-3">
-                    <img
+                    <img alt="Avatar"
                       src="https://api.dicebear.com/7.x/avataaars/svg?seed=Sarah"
                       alt="Sarah K."
                       className="w-12 h-12 rounded-full border-2 border-white shadow-md"
