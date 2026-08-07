@@ -1,0 +1,9 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/(app)/ai/page": "app/(app)/ai/page.js",
+  "/(app)/communities/page": "app/(app)/communities/page.js",
+  "/(app)/circles/page": "app/(app)/circles/page.js",
+  "/(app)/events/page": "app/(app)/events/page.js",
+  "/(app)/profile/page": "app/(app)/profile/page.js",
+  "/(app)/dashboard/page": "app/(app)/dashboard/page.js"
+}
