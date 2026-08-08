@@ -1,3 +1,5 @@
+"use client";
+
 /**
  * LoadingSpinner component.
  * Full-page and inline loading indicators.

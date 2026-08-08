@@ -1,3 +1,5 @@
+"use client";
+
 /**
  * EmptyState component.
  * Displays a friendly message when there's no content to show.
