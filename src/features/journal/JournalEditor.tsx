@@ -7,10 +7,9 @@
 import React, { useState, useEffect, useRef, useCallback } from "react";
 import { useRouter } from "next/navigation";
 import { motion } from "framer-motion";
-import { ArrowLeft, Sparkles, Tag, Save, Trash2, Lock, Globe, RefreshCw } from "lucide-react";
+import { ArrowLeft, Sparkles, Tag, Save, Lock, Globe, RefreshCw } from "lucide-react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import { Badge } from "@/components/ui/badge";
 import { journalService } from "@/services/journal.service";
 import type { AiJournalPrompt } from "@/types";
 import { ROUTES } from "@/constants";
@@ -70,7 +69,7 @@ export function JournalEditor() {
 
   const generateReflection = async () => {
     setIsGeneratingReflection(true);
-    const r = await journalService.generateReflection("current");
+    const r = await journalService.generateReflection();
     setReflection(r);
     setIsGeneratingReflection(false);
   };
@@ -132,7 +131,7 @@ export function JournalEditor() {
                   onClick={() => setContent((prev) => prev ? prev + "\n\n" + prompt.prompt + "\n" : prompt.prompt + "\n")}
                   className="w-full text-left text-sm text-primary-800 hover:text-primary p-2 rounded-xl hover:bg-primary-100 transition-colors"
                 >
-                  "                  &ldquo;{prompt.prompt}&rdquo;"
+                  &ldquo;{prompt.prompt}&rdquo;
                 </button>
               ))}
             </div>

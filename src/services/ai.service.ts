@@ -126,7 +126,7 @@ export const aiService = {
    * POST /ai/affirmation
    * Generates an affirmation based on conversation context.
    */
-  async generateAffirmationFromChat(_context: string): Promise<string> {
+  async generateAffirmationFromChat(): Promise<string> {
     await delay(1000);
 
     return "I am navigating challenges with wisdom and grace. Every difficulty I face is shaping me into someone stronger.";

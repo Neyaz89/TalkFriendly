@@ -99,7 +99,7 @@ export function LandingTestimonials() {
               <div className="flex items-center gap-3">
                 <img
                   src={t.avatar}
-                  alt={t.name}
+                  alt={`${t.name} avatar`}
                   className="h-10 w-10 rounded-full bg-primary-50"
                 />
                 <div>

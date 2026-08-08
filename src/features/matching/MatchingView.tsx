@@ -21,7 +21,7 @@ export function MatchingView() {
   const [connected, setConnected] = useState<Set<string>>(new Set());
 
   useEffect(() => {
-    matchingService.getPeerMatches().then((data) => {
+    void matchingService.getPeerMatches().then((data) => {
       setMatches(data);
       setIsLoading(false);
     });
@@ -30,7 +30,11 @@ export function MatchingView() {
   const handleConnect = (id: string) => {
     setConnected((prev) => {
       const next = new Set(prev);
-      next.has(id) ? next.delete(id) : next.add(id);
+      if (next.has(id)) {
+        next.delete(id);
+      } else {
+        next.add(id);
+      }
       return next;
     });
   };

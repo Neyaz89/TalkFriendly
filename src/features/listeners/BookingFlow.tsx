@@ -8,12 +8,11 @@
 import React, { useState, useEffect } from "react";
 import { useRouter } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
-import { ArrowLeft, ArrowRight, CheckCircle2 } from "lucide-react";
+import { ArrowLeft, ArrowRight, CheckCircle2, Video, Mic } from "lucide-react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Avatar } from "@/components/ui/avatar";
-import { Badge } from "@/components/ui/badge";
 import { listenerService } from "@/services/listener.service";
 import { bookingService } from "@/services/booking.service";
 import type { Listener, BookingSlot, Booking } from "@/types";
@@ -43,7 +42,7 @@ export function BookingFlow({ listenerId }: { listenerId: string }) {
 
   useEffect(() => {
     if (selectedDate) {
-      bookingService.getAvailableSlots(listenerId, selectedDate).then(setAvailableSlots);
+      void bookingService.getAvailableSlots().then(setAvailableSlots);
     }
   }, [selectedDate, listenerId]);
 

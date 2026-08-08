@@ -58,7 +58,7 @@ export const bookingService = {
    * GET /listeners/:id/slots
    * Returns available booking slots for a listener.
    */
-  async getAvailableSlots(_listenerId: string, _date: string): Promise<BookingSlot[]> {
+  async getAvailableSlots(): Promise<BookingSlot[]> {
     await delay(400);
 
     const allSlots = ["08:00", "09:00", "10:00", "11:00", "13:00", "14:00", "15:00", "16:00", "17:00", "18:00"];

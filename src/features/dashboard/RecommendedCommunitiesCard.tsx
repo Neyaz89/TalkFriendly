@@ -5,7 +5,7 @@ import Link from "next/link";
 import { Users, ArrowRight } from "lucide-react";
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Badge } from "@/components/ui/badge";
+
 import type { Community } from "@/types";
 import { ROUTES, COMMUNITY_CATEGORY_LABELS } from "@/constants";
 

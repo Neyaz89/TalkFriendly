@@ -82,7 +82,7 @@ export const MOCK_AI_PROMPTS: AiJournalPrompt[] = [
   { id: "prompt_004", prompt: "Write a letter of gratitude to someone who shaped you positively.", category: "gratitude" },
   { id: "prompt_005", prompt: "What would you do differently if you knew you couldn't fail?", category: "growth" },
   { id: "prompt_006", prompt: "Describe a challenge you faced recently. What did it teach you?", category: "reflection" },
-  { id: "prompt_007", prompt: "What does 'home' feel like to you right now?", category: "creative" },
+  { id: "prompt_007", prompt: "What does 'home' feel like to you right now?", category: "creativity" },
   { id: "prompt_008", prompt: "What are you avoiding, and why might that be?", category: "emotional" },
   { id: "prompt_009", prompt: "List 10 small things that bring you joy.", category: "gratitude" },
   { id: "prompt_010", prompt: "If your anxiety had a voice, what would it say to you today?", category: "emotional" },

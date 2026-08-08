@@ -49,7 +49,7 @@ export const profileService = {
    * POST /profile/avatar
    * Simulates uploading a profile photo.
    */
-  async updateAvatar(_file: File): Promise<{ avatarUrl: string }> {
+  async updateAvatar(): Promise<{ avatarUrl: string }> {
     await delay(1500);
     const avatarUrl = `https://api.dicebear.com/7.x/avataaars/svg?seed=${Date.now()}`;
     mockProfile = { ...mockProfile, avatar: avatarUrl };

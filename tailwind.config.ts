@@ -46,6 +46,8 @@ const config: Config = {
         },
         muted: "#6B6052",
         accent: {
+          DEFAULT:    "hsl(var(--accent))",
+          foreground: "hsl(var(--accent-foreground))",
           sage: "#A8B5A0",
           terracotta: "#D4896B",
           gold: "#E4BC6F",
@@ -69,10 +71,6 @@ const config: Config = {
         destructive: {
           DEFAULT:    "hsl(var(--destructive))",
           foreground: "hsl(var(--destructive-foreground))",
-        },
-        accent: {
-          DEFAULT:    "hsl(var(--accent))",
-          foreground: "hsl(var(--accent-foreground))",
         },
         popover: {
           DEFAULT:    "hsl(var(--popover))",

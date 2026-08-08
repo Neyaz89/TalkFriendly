@@ -6,7 +6,7 @@ import { Search, Users, Lock } from "lucide-react";
 import Link from "next/link";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
-import { Badge } from "@/components/ui/badge";
+
 import { Card, CardContent } from "@/components/ui/card";
 import { communityService } from "@/services/community.service";
 import type { Community, CommunityCategory } from "@/types";

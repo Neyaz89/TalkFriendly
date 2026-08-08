@@ -262,9 +262,9 @@ export function LandingHero() {
               <div className="flex -space-x-2">
                 {[1, 2, 3].map((i) => (
                   <div key={i} className="w-6 h-6 rounded-full border-2 border-white bg-gradient-to-br from-primary-100 to-primary-200 overflow-hidden">
-                    <img alt="Feature illustration"
+                    <img
                       src={`https://api.dicebear.com/7.x/avataaars/svg?seed=user${i}`}
-                      alt=""
+                      alt="Feature illustration"
                       className="w-full h-full"
                     />
                   </div>

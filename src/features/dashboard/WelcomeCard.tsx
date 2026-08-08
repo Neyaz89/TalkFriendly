@@ -35,7 +35,7 @@ export function WelcomeCard({ data }: WelcomeCardProps) {
                     {mood ? MOOD_LABELS[mood] : "Checked in"}
                   </Badge>
                 </div>
-                <p className="text-lg font-semibold text-text mb-1">Today's check-in complete</p>
+                <p className="text-lg font-semibold text-text mb-1">Today&apos;s check-in complete</p>
                 <p className="text-sm text-muted">{formatDate(todayEntry.createdAt, "EEEE, MMMM d")}</p>
 
                 {todayEntry.aiInsight && (
@@ -86,7 +86,7 @@ export function WelcomeCard({ data }: WelcomeCardProps) {
             <p className="text-xs font-semibold text-muted uppercase tracking-wider mb-2">
               Today&apos;s Reflection
             </p>
-            <p className="text-sm text-text italic leading-relaxed">&ldquo;{data.todayReflection}&rdquo;</p>
+            <p className="text-sm text-text italic leading-relaxed">&quot;{data.todayReflection}&quot;</p>
           </div>
         )}
       </CardContent>

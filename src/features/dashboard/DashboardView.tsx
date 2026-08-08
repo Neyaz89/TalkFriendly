@@ -13,8 +13,8 @@ import { useAuth } from "@/contexts/AuthContext";
 import { getGreeting } from "@/lib/utils";
 import { ROUTES } from "@/constants";
 import { 
-  Calendar, BookOpen, Users, Headphones, 
-  TrendingUp, Target, Sparkles, ArrowRight,
+  BookOpen, Users, Headphones, 
+  Sparkles,
   MessageCircle, Heart, Activity, Star
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -162,7 +162,7 @@ export function DashboardView() {
                           </div>
                           <div className="flex-1 bg-gradient-to-br from-[#FAF7F0] to-white rounded-2xl rounded-tl-sm p-4 border border-[#B8936E]/10">
                             <p className="text-sm text-[#2A2419] leading-relaxed">
-                              Hey {firstName}! I'm really glad you're here. How's your day been so far?
+                              Hey {firstName}! I&apos;m really glad you&apos;re here. How&apos;s your day been so far?
                             </p>
                             <span className="text-xs text-[#8F8275] mt-2 block">4:30 PM</span>
                           </div>
@@ -171,7 +171,7 @@ export function DashboardView() {
                         <div className="flex gap-3 justify-end">
                           <div className="max-w-md bg-gradient-to-br from-[#B8936E] to-[#9D7851] text-white rounded-2xl rounded-tr-sm p-4 shadow-md">
                             <p className="text-sm leading-relaxed">
-                              Honestly, a bit rough. Work has been overwhelming and I've felt quite isolated.
+                              Honestly, a bit rough. Work has been overwhelming and I&apos;ve felt quite isolated.
                             </p>
                             <span className="text-xs text-white/80 mt-2 block text-right">4:21 PM</span>
                           </div>
@@ -300,7 +300,7 @@ export function DashboardView() {
                 <div className="bg-gradient-to-br from-[#B8936E]/5 to-[#E4BC6F]/5 rounded-2xl p-6 border border-[#B8936E]/20 shadow-md">
                   <h3 className="text-sm font-semibold text-[#2A2419] mb-1">SUGGESTED LISTENER</h3>
                   <div className="mt-4 flex items-start gap-3">
-                    <img alt="Avatar"
+                    <img
                       src="https://api.dicebear.com/7.x/avataaars/svg?seed=Sarah"
                       alt="Sarah K."
                       className="w-12 h-12 rounded-full border-2 border-white shadow-md"
@@ -326,9 +326,9 @@ export function DashboardView() {
               {/* Today's Affirmation */}
               <motion.div variants={item}>
                 <div className="bg-gradient-to-br from-[#FAF7F0] to-white rounded-2xl p-6 border border-[#B8936E]/10 shadow-md">
-                  <h3 className="text-sm font-semibold text-[#2A2419] mb-3">Today's affirmation</h3>
+                  <h3 className="text-sm font-semibold text-[#2A2419] mb-3">Today&apos;s affirmation</h3>
                   <p className="text-[#2A2419] font-medium italic leading-relaxed mb-4">
-                    "I am allowed to rest. I am enough exactly as I am."
+                    &ldquo;I am allowed to rest. I am enough exactly as I am.&rdquo;
                   </p>
                   <Button variant="outline" size="sm" className="w-full" asChild>
                     <Link href={ROUTES.AFFIRMATIONS}>View all</Link>

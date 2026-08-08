@@ -37,7 +37,7 @@ export function JournalEntryView({ entryId }: { entryId: string }) {
 
   const handleGenerateReflection = async () => {
     setIsGenerating(true);
-    const r = await journalService.generateReflection(entryId);
+    const r = await journalService.generateReflection();
     setReflection(r);
     setIsGenerating(false);
   };

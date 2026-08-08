@@ -14,7 +14,6 @@ import {
   ResponsiveContainer, CartesianGrid, Legend,
 } from "recharts";
 import { Button } from "@/components/ui/button";
-import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { moodService } from "@/services/mood.service";
 import type { MoodHistory, MoodEntry } from "@/types";
