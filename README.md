@@ -1,4 +1,4 @@
-# Heylo — Mental Wellbeing Platform
+# TalkFreindly — Mental Wellbeing Platform
 
 > Meaningful human connection, supported by AI.
 
